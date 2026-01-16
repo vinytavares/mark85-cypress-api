@@ -1,0 +1,28 @@
+{
+   
+    "remove": {
+        "user": {
+            "name": "Miles Morales",
+            "email": "cabecadeteia@marvel.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Construir novo traje",
+            "tags": [
+                "teias",
+                "traje",
+                "acessorios"
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "Bruce Wayne",
+            "email": "bruce@wayne.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Reparar Batmóvel"
+        }
+    }
+}

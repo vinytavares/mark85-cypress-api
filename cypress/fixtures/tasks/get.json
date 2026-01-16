@@ -1,0 +1,57 @@
+{
+    "list": {
+        "user": {
+            "name": "Scott Summers",
+            "email": "summers@xmen.com",
+            "password": "vi1234"
+        },
+        "tasks": [
+            {
+                "name": "Estud4r bibli4 ",
+                "tags": [
+                    "bibli4 ",
+                    "cristianismo"
+                ]
+            },
+            {
+                "name": "Estud4r selenium",
+                "tags": [
+                    "Java"
+                ]
+            },
+            {
+                "name": "Estud4r cypress",
+                "tags": [
+                    "cypress",
+                    "javascript",
+                    "nodejs"
+                ]
+            }
+        ]
+    },
+    "unique": {
+        "user": {
+            "name": "Natasha Romanoff",
+            "email": "viuva@marvel.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Preparar os equipamentos",
+            "tags": [
+                "arma",
+                "ferrões",
+                "munições"
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "Peter Quill",
+            "email": "senhordasestrelas@guardioes.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Reparos na nave"
+        }
+    }
+}

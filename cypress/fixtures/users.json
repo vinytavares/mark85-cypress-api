@@ -1,0 +1,30 @@
+{
+    "login": {
+        "name": "Chris Evans",
+        "email": "Chris@outlook.com",
+        "password": "vi1234"
+    },
+    "inv_pass": {
+        "email": "vinicius@outlook.com",
+        "password": "123456"
+    },
+    "email_404": {
+        "email": "404@outlook.com",
+        "password": "123456"
+    },
+    "create": {
+        "name": "Vinicius Tavares",
+        "email": "vinicius@outlook.com",
+        "password": "vi1234"
+    },
+    "dup_email": {
+        "name": "Jhonny Storm",
+        "email": "Jhonny@gmail.com",
+        "password": "vi1234"
+    },
+    "required": {
+        "name": "Jhonny Storm",
+        "email": "Jhonny@gmail.com",
+        "password": "vi1234"
+    }
+}

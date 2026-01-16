@@ -1,0 +1,26 @@
+{
+    "update": {
+        "user": {
+            "name": "Barry allen",
+            "email": "allen@flash.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Fechar o caso em aberto",
+            "tags": [
+                "compras",
+                "dccomics"
+            ]
+        }
+    },
+    "not_found": {
+        "user": {
+            "name": "Clark Kent",
+            "email": "kent@superman.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "Escrever matéria para o jornal"
+        }
+    }
+}

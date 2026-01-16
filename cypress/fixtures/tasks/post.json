@@ -1,0 +1,27 @@
+{
+    "create": {
+        "user": {
+            "name": "Vinicius dos Santos",
+            "email": "Vinicius@gmail.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "pagar fatura do cartão",
+            "tags": [
+                "nubank",
+                "ourocard",
+                "mercadopago"
+            ]
+        }
+    },
+    "dup": {
+        "user": {
+            "name": "Sam Wilson",
+            "email": "falcao@gmail.com",
+            "password": "vi1234"
+        },
+        "task": {
+            "name": "fazer compra de equipamentos"
+        }
+    }
+}
